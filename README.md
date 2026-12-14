@@ -15,4 +15,4 @@ A study repository for practicing Git and GitHub.
 - [x] Make the first commits
 - [x] Add first programs
 - [x] Create memes folder
-- [ ] Stay active for 70 days (69/70)
+- [x] Stay active for 70 days (70/70)
